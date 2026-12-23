@@ -1,0 +1,18 @@
+<RCC>
+    <qresource prefix="/">
+        <file>main.qml</file>
+        <file>InicioView.qml</file>
+        <file>DetalleInvView.qml</file>
+        <file>AlarmaDetalleView.qml</file>
+        <file>MandoActuadorView.qml</file>
+        <file>ProgramacionView.qml</file>
+        <file>TendenciasView.qml</file>
+        <file>UsuarioView.qml</file>
+        <file>HistoricoView.qml</file>
+        <file>AppState.qml</file>
+        <file>BigButton.qml</file>
+        <file>HeaderBar.qml</file>
+        <file>AlarmBanner.qml</file>
+        <file>NavBar.qml</file>
+    </qresource>
+</RCC>
